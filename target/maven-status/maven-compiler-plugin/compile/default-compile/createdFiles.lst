@@ -1,7 +1,0 @@
-com\marcio\violoes\PrototypeVioloesApplication.class
-com\marcio\violoes\prototype\FabricaPrototiposViolao.class
-com\marcio\violoes\profunda\ViolaoProfundo.class
-com\marcio\violoes\modelo\ViolaoPrototype.class
-com\marcio\violoes\superficial\ViolaoSuperficial.class
-com\marcio\violoes\modelo\CaracteristicasViolao.class
-com\marcio\violoes\modelo\ViolaoBase.class
